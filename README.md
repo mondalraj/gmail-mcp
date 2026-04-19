@@ -101,7 +101,7 @@ Add to your `.vscode/mcp.json` in the workspace (or user settings):
   "servers": {
     "gmail": {
       "command": "node",
-      "args": ["/ABSOLUTE/PATH/TO/get-newsletters-email-mcp/dist/index.js"],
+      "args": ["/ABSOLUTE/PATH/TO/gmail-mcp/dist/index.js"],
       "env": {
         "GMAIL_CREDENTIALS_PATH": "/ABSOLUTE/PATH/TO/credentials.json"
       }
@@ -119,7 +119,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json`:
   "mcpServers": {
     "gmail": {
       "command": "node",
-      "args": ["/ABSOLUTE/PATH/TO/get-newsletters-email-mcp/dist/index.js"],
+      "args": ["/ABSOLUTE/PATH/TO/gmail-mcp/dist/index.js"],
       "env": {
         "GMAIL_CREDENTIALS_PATH": "/ABSOLUTE/PATH/TO/credentials.json"
       }

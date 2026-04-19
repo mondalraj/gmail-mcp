@@ -120,7 +120,7 @@ Build a TypeScript MCP server (stdio transport) that connects to the Gmail API v
 ## Project Structure
 
 ```
-get-newsletters-email-mcp/
+gmail-mcp/
 ├── package.json
 ├── tsconfig.json
 ├── .env.example
