@@ -1,0 +1,28 @@
+{
+  "name": "gmail-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for reading Gmail emails — subject, sender, labels, and categories",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "gmail-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "rebuild": "tsc && echo 'Build done — restart the MCP server in VS Code'",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": ["mcp", "gmail", "email"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "googleapis": "^144.0.0",
+    "open": "^10.1.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
